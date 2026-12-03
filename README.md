@@ -8,7 +8,6 @@
 
 A deep learning project implementing a Convolutional Neural Network (CNN) for automated classification of white blood cells from microscopic images, achieving 95% accuracy across five cell types.
 
-**Author:** Muhammad Husnain Ali
 
 ## 🛠️ Technologies Used
 
@@ -101,7 +100,7 @@ Input (128x128x3)
 ## 🚀 Quick Start
 
 ### 1. Open in Colab
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/M-Husnain-Ali/White-Blood-Cell-Classification/blob/main/code.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/White-Blood-Cell-Classification/blob/main/code.ipynb)
 
 ### 2. Install Dependencies
 ```python
@@ -182,8 +181,6 @@ print(f"Predicted: {predicted_class} with {confidence:.2%} confidence")
 ## 📞 Support
 
 For questions and support:
-- Open an [Issue](https://github.com/M-Husnain-Ali/White-Blood-Cell-Classification/issues)
-- Contact: m.husnainali.work@gmail.com
 
 ## 🙏 Acknowledgments
 
@@ -193,4 +190,4 @@ For questions and support:
 - All contributors to this project
 
 ---
-Made with ❤️ by Muhammad Husnain Ali
+Made with ❤️ by the contributors
